@@ -1,4 +1,4 @@
-# TP Calcul Numérique — Résolution de A·x = b
+# Calcul Numérique — Résolution de A·x = b
 
 Projet réorganisé : **uniquement les méthodes de résolution de systèmes linéaires**.
 Les fichiers liés aux **matrices creuses** (COO, CRS, CSC et les produits `ProduitCoo`,
